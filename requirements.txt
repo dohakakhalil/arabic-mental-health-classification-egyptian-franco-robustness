@@ -1,0 +1,12 @@
+# Preinstalled on Colab / Kaggle: torch, transformers, scikit-learn, pandas, numpy, tabulate, huggingface_hub
+torch
+transformers
+scikit-learn
+pandas
+numpy
+tabulate
+huggingface_hub
+# Installed by notebook cell 0.3
+bitsandbytes
+accelerate
+sentence-transformers
